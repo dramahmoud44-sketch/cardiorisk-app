@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "CardioRisk",
+    "slug": "cardiorisk",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "cardiorisk",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#c0392b",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.cardiorisk"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#c0392b"
+      },
+      "package": "com.yourname.cardiorisk"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": ["expo-router"]
+  }
+}
